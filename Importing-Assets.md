@@ -2,3 +2,8 @@ During development of any project in Unity, there will be a need to import asset
 
 ### The easiest way is to open the assets you want to import in an explorer window and simply drag and drop it into your Assets Folder in Unity itself:
 
+![1](https://raw.githubusercontent.com/DeniseBischof/Unity_Introduction/main/Images/Asset_Import/Unity_Import_DnD.png)
+
+Another way is to go to _Assets -> Import New Asset..._ and add the Asset via the explorer window.
+
+![2](https://raw.githubusercontent.com/DeniseBischof/Unity_Introduction/main/Images/Asset_Import/2.png)
