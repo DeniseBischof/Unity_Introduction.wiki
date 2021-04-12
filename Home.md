@@ -4,7 +4,7 @@ Welcome to the Unity Introduction Wiki!
 * [Unity Interface](https://github.com/DeniseBischof/Unity_Introduction/wiki/02.-Unity-Interface)
 * [Importing Packages](https://github.com/DeniseBischof/Unity_Introduction/wiki/03.-Importing-Packages)
 * [Importing Assets](https://github.com/DeniseBischof/Unity_Introduction/wiki/04.-Importing-Assets)
-* [Adding New Objects](https://github.com/DeniseBischof/Unity_Introduction/wiki/05.-Adding-New-Objects)
+* [Adding New Objects to a Scene](https://github.com/DeniseBischof/Unity_Introduction/wiki/05.-Adding-New-Objects-to-a-Scene)
 * [Changing Materials](https://github.com/DeniseBischof/Unity_Introduction/wiki/06.-Changing-Materials)
 * [Creating a new Skybox](https://github.com/DeniseBischof/Unity_Introduction/wiki/07.-Creating-a-new-Skybox)
 * [Easy 2D Animation](https://github.com/DeniseBischof/Unity_Introduction/wiki/08.-Easy-2D-Animation)
