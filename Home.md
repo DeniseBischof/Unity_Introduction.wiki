@@ -1,4 +1,6 @@
-Welcome to the Unity Introduction Wiki!
+### Welcome to the Unity Introduction Wiki!
+
+To use the Template, please download the [Package](https://github.com/DeniseBischof/Unity_Introduction/releases/tag/1.0) and add it to your project according to this [section](https://github.com/DeniseBischof/Unity_Introduction/wiki/03.-Importing-Packages).
 
 * [Installing Unity](https://github.com/DeniseBischof/Unity_Introduction/wiki/01.-Installing-Unity)
 * [Unity Interface](https://github.com/DeniseBischof/Unity_Introduction/wiki/02.-Unity-Interface)
